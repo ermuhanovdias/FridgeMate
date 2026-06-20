@@ -7,7 +7,9 @@
     "dev:web": "npm run dev --prefix web-app",
     "dev:admin": "npm run dev --prefix admin-panel",
     "dev": "concurrently -n web,admin -c cyan,magenta \"npm run dev:web\" \"npm run dev:admin\"",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "keywords": [],
   "author": "",
@@ -16,6 +18,7 @@
     "firebase-admin": "^13.7.0"
   },
   "devDependencies": {
-    "concurrently": "^9.2.1"
+    "concurrently": "^9.2.1",
+    "wrangler": "^4.103.0"
   }
 }
