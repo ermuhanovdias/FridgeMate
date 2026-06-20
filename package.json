@@ -1,0 +1,21 @@
+{
+  "name": "fridgemate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "seed_recipes.js",
+  "scripts": {
+    "dev:web": "npm run dev --prefix web-app",
+    "dev:admin": "npm run dev --prefix admin-panel",
+    "dev": "concurrently -n web,admin -c cyan,magenta \"npm run dev:web\" \"npm run dev:admin\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase-admin": "^13.7.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

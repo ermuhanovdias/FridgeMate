@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60595708344",
+    "project_id": "fridgemate-e5953",
+    "storage_bucket": "fridgemate-e5953.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60595708344:android:0650b1d7504c573978ef4d",
+        "android_client_info": {
+          "package_name": "com.fridgemate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUll1SG5dt6kKa1Wew9V3l1zEq3pEZFDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

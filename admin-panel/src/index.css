@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-dark: #0b1220;
+  --bg-card: rgba(15, 23, 42, 0.82);
+  --primary: #64748b;
+  --primary-hover: #56657a;
+  --accent: #475569;
+  --text-light: #eef2ff;
+  --text-muted: #94a3b8;
+  --border-color: rgba(148, 163, 184, 0.22);
+  --sidebar-w: 260px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-light);
+}
+
+body {
+  background: var(--bg-dark);
+  background-image: 
+    radial-gradient(circle at 12% 42%, rgba(100, 116, 139, 0.12), transparent 28%),
+    radial-gradient(circle at 85% 24%, rgba(71, 85, 105, 0.1), transparent 28%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism Classes */
+.glass {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.28);
+}
+
+/* Buttons */
+.btn {
+  background: rgba(100, 116, 139, 0.22);
+  color: var(--text-light);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  background: rgba(100, 116, 139, 0.3);
+  box-shadow: 0 6px 14px rgba(2, 6, 23, 0.35);
+}
+.btn-secondary {
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid var(--border-color);
+}
+.btn-secondary:hover {
+  background: rgba(148, 163, 184, 0.18);
+  box-shadow: none;
+}
+.btn-danger {
+  background: transparent;
+  color: #ef4444;
+  border: 1px solid #ef4444;
+}
+.btn-danger:hover {
+  background: #ef4444;
+  color: white;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4);
+}
+
+/* Layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar-w);
+  height: 100vh;
+  position: fixed;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  border-right: 1px solid rgba(148, 163, 184, 0.22);
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(20px);
+  z-index: 50;
+}
+
+.sidebar-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover, .nav-item.active {
+  background: rgba(148, 163, 184, 0.14);
+  color: var(--text-light);
+}
+
+.main-content {
+  margin-left: var(--sidebar-w);
+  width: calc(100% - var(--sidebar-w));
+  padding: 40px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Card Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.card {
+  padding: 24px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(148, 163, 184, 0.35);
+}
+.card-icon {
+  margin-bottom: 16px;
+  color: #a9b4c7;
+}
+.card-header {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.card-value {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* Tables */
+.table-container {
+  overflow-x: auto;
+  padding: 1px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 16px 24px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+th {
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+tr:last-child td {
+  border-bottom: none;
+}
+tr:hover td {
+  background: rgba(148, 163, 184, 0.08);
+}
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.action-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+.action-btn:hover {
+  background: rgba(148, 163, 184, 0.16);
+  color: white;
+}
+.action-btn.delete:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+/* Forms */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.form-group {
+  margin-bottom: 20px;
+}
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+.form-control {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(2, 6, 23, 0.42);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: white;
+  transition: all 0.3s;
+  font-size: 15px;
+}
+textarea.form-control {
+  resize: vertical;
+  min-height: 100px;
+}
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(100, 116, 139, 0.25);
+}
+
+.dynamic-list-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+.dynamic-list-item .form-control {
+  margin-bottom: 0;
+}
+
+/* Light theme */
+html.theme-light {
+  --bg-dark: #eef2f7;
+  --bg-card: rgba(255, 255, 255, 0.94);
+  --text-light: #111827;
+  --text-muted: #6b7280;
+  --border-color: rgba(100, 116, 139, 0.2);
+  --primary: #64748b;
+  --primary-hover: #56657a;
+  --accent: #475569;
+}
+
+html.theme-light body {
+  background: var(--bg-dark);
+  background-image: none;
+}
+
+html.theme-light .sidebar {
+  background: rgba(241, 245, 249, 0.98);
+  border-right-color: var(--border-color);
+}
+
+html.theme-light .nav-item {
+  color: var(--text-muted);
+}
+
+html.theme-light .nav-item:hover,
+html.theme-light .nav-item.active {
+  color: var(--text-light);
+}
+
+html.theme-light .form-control {
+  color: var(--text-light);
+  background: rgba(148, 163, 184, 0.12);
+  border-color: var(--border-color);
+}
+
+html.theme-light .sidebar-logo {
+  -webkit-text-fill-color: var(--text-light);
+  color: var(--text-light);
+}
+
+html.theme-light table tr:hover td {
+  background: rgba(0, 0, 0, 0.03);
+}

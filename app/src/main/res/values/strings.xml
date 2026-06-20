@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FridgeMate</string>
+    <string name="products">Products</string>
+    <string name="recipes">Recipes</string>
+    <string name="notifications">Notifications</string>
+    <string name="add_product">Add Product</string>
+    <string name="expiring_soon">Expiring Soon</string>
+    <string name="what_to_cook">What to Cook?</string>
+    <string name="support_whatsapp_phone">77786274712</string>
+    <string name="support_whatsapp_message">Здравствуйте! Пишу из приложения FridgeMate.</string>
+    <string name="about_app_version">Версия %1$s</string>
+</resources>

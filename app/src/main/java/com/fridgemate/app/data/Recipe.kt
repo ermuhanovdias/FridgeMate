@@ -1,0 +1,31 @@
+package com.fridgemate.app.data
+
+data class Recipe(
+    val id: String = "",
+    val title: String = "",
+    val description: String = "",
+    val image: String = "",
+    val cookTime: Int = 0,
+    val calories: Int = 0,
+    val difficulty: String = "Легко",
+    val cuisine: String = "",
+    val category: String = "",
+    val rating: Double = 0.0,
+    val ingredients: List<Ingredient> = emptyList(),
+    val steps: List<RecipeStep> = emptyList(),
+    val popular: Boolean = false,
+    val titleEn: String = "",
+    val titleKk: String = "",
+    val descriptionEn: String = "",
+    val descriptionKk: String = "",
+    val categoryEn: String = "",
+    val categoryKk: String = "",
+    val cuisineEn: String = "",
+    val cuisineKk: String = "",
+    val difficultyEn: String = "",
+    val difficultyKk: String = "",
+    val ingredientsEn: List<Ingredient> = emptyList(),
+    val ingredientsKk: List<Ingredient> = emptyList(),
+    val stepsEn: List<RecipeStep> = emptyList(),
+    val stepsKk: List<RecipeStep> = emptyList()
+)

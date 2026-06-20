@@ -1,0 +1,35 @@
+.splash {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, var(--color-primary), var(--color-primary-light));
+}
+
+.splash__content {
+  text-align: center;
+  color: white;
+}
+
+.splash__icon {
+  font-size: 72px;
+  margin-bottom: 16px;
+}
+
+.splash__title {
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.splash__tagline {
+  font-size: 15px;
+  opacity: 0.9;
+  margin: 0 0 32px;
+}
+
+.splash__spinner {
+  border-color: rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  margin: 0 auto;
+}

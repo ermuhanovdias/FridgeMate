@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CookHelp.ru inspired: warm, food-friendly palette -->
+    <color name="primary">#E85D04</color>
+    <color name="primary_dark">#D45103</color>
+    <color name="primary_light">#FF8A3D</color>
+    <color name="accent">#2D6A4F</color>
+    <color name="accent_light">#40916C</color>
+    <color name="surface">#FFFBF5</color>
+    <color name="background">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B6B6B</color>
+    <color name="expiring_warning">#DC2626</color>
+    <color name="expiring_soon">#F59E0B</color>
+    <color name="splash_background">#FFFFFF</color>
+</resources>

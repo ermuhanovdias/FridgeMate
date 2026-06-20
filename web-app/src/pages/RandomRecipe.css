@@ -1,0 +1,34 @@
+.random-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.random-header .page-header-block {
+  padding: 32px 0 0;
+}
+
+.random-content {
+  padding: 32px 0 48px;
+}
+
+.random-result {
+  max-width: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.random-content .page-loading p {
+  margin-top: 16px;
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 768px) {
+  .random-result {
+    max-width: 400px;
+  }
+}
